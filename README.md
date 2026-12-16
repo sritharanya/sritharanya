@@ -1,13 +1,6 @@
 <div align="center">
-
-<img src="./assets/banner.png" width="100%" />
-
+<img src="./assets/Sritharanya_ Full Stack Developer Banner.png" width="100%" />
 <br/>
-
-### ✿ Hello, welcome to my little coding world ✿
-
-*Full Stack Developer | Creative Thinker | Lifelong Learner*
-
 </div>
 <!-- Animated Header -->
 <div align="center">
