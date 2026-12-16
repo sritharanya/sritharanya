@@ -1,194 +1,232 @@
  
-<!--
-  SRITHARANYA | LAVENDER NIGHT DEVELOPER DASHBOARD
-  GitHub profile README
--->
+<!-- SRITHARANYA | EDITORIAL DEVELOPER PORTFOLIO -->
 
-<div align="center">
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-<img src="./assets/banner.png" width="100%" alt="Lavender anime coding world"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-FULL_STACK_DEVELOPER-B69AD8?style=flat-square" />
+
+# Hello, I'm Sritharanya. 🌷
+
+### Full Stack Developer
+
+I build thoughtful digital experiences by combining modern technologies, creative problem-solving, and a passion for continuous learning.
+
+I enjoy developing responsive web applications, exploring backend architecture, and transforming ideas into practical solutions.
+
+**Currently exploring:** React · C# · ASP.NET · Oracle · Power BI
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+universe+%E2%9C%A8;Full+Stack+Developer;Building+beautiful+things+with+code;Powered+by+curiosity+and+coffee+%E2%98%95" />
+<img src="https://komarev.com/ghpvc/?username=sritharanya&style=flat-square&color=9D7CD8&label=PROFILE+VISITS" />
+<img src="https://img.shields.io/github/followers/sritharanya?style=flat-square&color=9D7CD8&label=FOLLOWERS" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sritharanya&style=for-the-badge&color=9D7CD8&label=PROFILE+VISITORS" alt="Profile visitor counter"/>
+[GitHub Profile](https://github.com/sritharanya)
 
-&nbsp;
-<img src="https://img.shields.io/github/followers/sritharanya?style=for-the-badge&color=9D7CD8&labelColor=171525&label=FOLLOWERS" alt="GitHub followers"/>
+</td>
+<td width="35%" valign="middle">
 
-<br/><br/>
+<img src="./assets/anime-banner.png" width="100%" alt="Anime developer portrait"/>
 
-**✦ Welcome to my little corner of the internet ✦**
-
-*Where creativity meets technology, and every line of code tells a story.*
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌙 Developer Profile
+## 01 — Professional Profile
 
-<!-- <img align="right" width="190" src="./assets/coding-corner.png" alt="Anime developer illustration"/> -->
+**A developer with a creative mindset and a practical approach to problem-solving.**
 
-Hi! I'm **Sritharanya**, a Full Stack Developer passionate about building modern web applications and thoughtful digital experiences.
+I'm Sritharanya, a Full Stack Developer interested in building user-friendly applications and meaningful digital experiences.
 
-I enjoy exploring new technologies, designing responsive interfaces, and developing solutions that combine functionality with creativity.
+My interests span frontend development, backend programming, database management, and data analytics. I enjoy learning how different technologies work together to create reliable and engaging applications.
 
-**Currently working with:**
-
-- ⚛️ React & JavaScript
-- 💜 C# & ASP.NET
-- 🗄️ Oracle Database
-- 📊 Power BI
-- 🔗 REST API integration
-
-<br clear="right"/>
+| Professional focus | Areas of interest |
+|:---|:---|
+| Frontend development | Responsive interfaces and React |
+| Backend development | C# and ASP.NET |
+| Database management | Oracle |
+| Data analytics | Power BI |
+| API integration | REST APIs |
 
 ---
 
-## ✨ Developer Dashboard
+## 02 — Technical Expertise
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sritharanya&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A7FF&text_color=D8D4E8&icon_color=B69AFF&rank_icon=github" width="49%" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4A7FF&text_color=D8D4E8" width="49%" alt="Most used languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=sritharanya&hide_border=true&background=0D1117&ring=C4A7FF&fire=E5A3D1&currStreakLabel=C4A7FF&sideLabels=C4A7FF&currStreakNum=FFFFFF&sideNums=D8D4E8&dates=85809A" width="75%" alt="GitHub streak"/>
-
-</div>
-
----
-
-## 🏆 Achievements & Activity
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sritharanya&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub trophies"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sritharanya&bg_color=0D1117&color=C4A7FF&line=9D7CD8&point=E5A3D1&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
-
-</div>
-
----
-
-## 🪄 My Technology Universe
-
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 **FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
 
-<br/><br/>
+</td>
+<td width="50%" valign="top">
 
 **BACKEND**
 
-<img src="https://skillicons.dev/icons?i=dotnet,cs&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=dotnet,cs&theme=dark" />
 
-<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**DATABASE & ANALYTICS**
+**DATABASE**
 
-<img src="https://skillicons.dev/icons?i=oracle&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=oracle&theme=dark" />
 
-<br/><br/>
+</td>
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/Power%20BI-242036?style=for-the-badge&logo=powerbi&logoColor=F2C811"/>
-<img src="https://img.shields.io/badge/REST%20API-242036?style=for-the-badge&logo=fastapi&logoColor=C4A7FF"/>
+**DATA & INTEGRATION**
 
-</div>
-
----
-
-## 🐾 The Mischief Department
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180" alt="Cat typing on a computer"/>
-
-### Meet my little coding companions!
-
-| Companion | Job description |
-|:---:|:---|
-| 🐱 Mochi | Professional bug creator |
-| 🐶 Boba | Chief happiness officer |
-| 🐰 Mimi | Keeper of creative ideas |
-
+<img src="https://img.shields.io/badge/Power_BI-28213A?style=flat-square&logo=powerbi&logoColor=F2C811"/>
 <br/>
+<img src="https://img.shields.io/badge/REST_API-28213A?style=flat-square&logo=fastapi&logoColor=C4A7FF"/>
 
-`[ Mochi is typing... ]`
-
-`[ Boba is supervising... ]`
-
-`[ Mimi is probably sleeping... ]`
-
-*They contribute absolutely nothing to the codebase, but everything to morale.*
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌱 Contribution Garden
+## 03 — GitHub Dashboard
 
-<div align="center">
+*A snapshot of my coding activity, language preferences, and development journey.*
 
-*Little commits, little improvements, beautiful progress.*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/sritharanya/sritharanya/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
+**CONTRIBUTION OVERVIEW**
 
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=sritharanya&show_icons=true&hide_border=true&bg_color=171525&title_color=C4A7FF&text_color=DDD5E9&icon_color=B69AFF" width="100%"/>
 
----
+</td>
+<td width="50%" valign="top">
 
-## 💻 Currently Building My Skills
+**LANGUAGE DISTRIBUTION**
 
-<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya&layout=compact&hide_border=true&bg_color=171525&title_color=C4A7FF&text_color=DDD5E9" width="100%"/>
 
-| Learning path | Focus |
-|:---|:---|
-| ⚛️ Frontend | Interactive React applications |
-| 💜 Backend | ASP.NET & C# |
-| 🔗 Integration | REST APIs |
-| 📊 Analytics | Power BI & data insights |
-| 🌷 Growth | Better architecture and clean code |
+</td>
+</tr>
+</table>
 
-</div>
+**DEVELOPMENT STREAK**
 
----
+<img src="https://streak-stats.demolab.com?user=sritharanya&hide_border=true&background=171525&ring=B69AFF&fire=E5A3D1&currStreakLabel=C4A7FF&sideLabels=C4A7FF&currStreakNum=FFFFFF&sideNums=DDD5E9&dates=99909F" width="100%"/>
 
-## 🎀 A Little More About Me
+**ACTIVITY TIMELINE**
 
-- ✨ I enjoy creating things that are both beautiful and useful.
-- 🌸 I love learning new tools and technologies.
-- 💻 I believe in writing clean, maintainable code.
-- 🌱 Every project is another opportunity to grow.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sritharanya&bg_color=171525&color=C4A7FF&line=9D7CD8&point=E5A3D1&area=true&hide_border=true" width="100%"/>
 
 ---
 
-## 💌 Let's Connect
+## 04 — My Coding Companions
 
-<div align="center">
+<table>
+<tr>
+<td width="28%" valign="middle">
+
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100%" alt="Typing cat GIF"/>
+
+</td>
+<td width="72%" valign="middle">
+
+**THE MISCHIEF DEPARTMENT**
+
+🐱 **Mochi** — Professional bug creator.
+
+🐶 **Boba** — Chief happiness officer.
+
+🐰 **Mimi** — Creative ideas specialist.
+
+*They don't write code. They supervise the person who does.*
+
+</td>
+</tr>
+</table>
+
+---
+
+## 05 — Growing Every Day
+
+<table>
+<tr>
+<td width="33%">
+
+**01 / LEARN**
+
+Exploring new technologies and development practices.
+
+</td>
+<td width="33%">
+
+**02 / BUILD**
+
+Turning concepts into practical applications.
+
+</td>
+<td width="33%">
+
+**03 / IMPROVE**
+
+Refining skills through experimentation and projects.
+
+</td>
+</tr>
+</table>
+
+**MY CONTRIBUTION GARDEN**
+
+<img src="https://raw.githubusercontent.com/sritharanya/sritharanya/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation"/>
+
+---
+
+## 06 — Let's Connect
+
+I'm always interested in connecting with developers, sharing ideas, and learning from new experiences.
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+**Sritharanya**
+
+Full Stack Developer
+
+Building with curiosity. Growing with every project.
 
 <a href="https://github.com/sritharanya">
-<img src="https://img.shields.io/badge/GitHub-9D7CD8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-9D7CD8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
+</td>
+<td width="35%" valign="middle">
 
-*Thank you for visiting my little digital universe.*
+<img src="./assets/banner.png" width="100%" alt="Anime coding companion illustration"/>
 
-### 🌙 Dream. Design. Develop. Repeat.
+</td>
+</tr>
+</table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171525,50:514078,100:9D7CD8&height=120&section=footer" width="100%"/>
+
+<div align="center">
+
+*Thank you for taking a moment to explore my work.*
+
+**Code with purpose · Create with curiosity · Grow with passion**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171525,50:514078,100:9D7CD8&height=100&section=footer" width="100%"/>
 
 </div>
 
-<!-- END OF README -->
+<!-- END -->
+
