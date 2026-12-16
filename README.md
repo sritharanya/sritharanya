@@ -4,10 +4,10 @@
 <table>
 <tr>
 <td width="65%" valign="middle">
-
+<img src="./assets/Sritharanya_ Full Stack Developer Banner.png" width=100%>
 <!-- <img src="https://img.shields.io/badge/PORTFOLIO-FULL_STACK_DEVELOPER-B69AD8?style=flat-square" /> -->
 
-# Hello, I'm Sritharanya. 🌷
+# Hello, I'm Sritharanya.
 
 ### Full Stack Developer
 
@@ -29,7 +29,7 @@ I enjoy developing responsive web applications, exploring backend architecture, 
 </td>
 <td width="35%" valign="middle">
 
-<img src="./assets/anime-banner.png" width="100%" alt="Anime developer portrait"/>
+<img src="./assets/Code, Curiosity, and Growth.png" width="100%" alt="Anime developer portrait"/>
 
 </td>
 </tr>
