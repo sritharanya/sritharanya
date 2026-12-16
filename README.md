@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Sritharanya - Full Stack Developer"/>
-</p>
-
 <!-- Animated Header -->
 <div align="center">
 
