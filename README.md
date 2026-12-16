@@ -1,368 +1,84 @@
+\<div align="center">
 
-<!-- =========================================================
-     SRITHARANYA | FULL STACK DEVELOPER
-     MIDNIGHT LAVENDER PORTFOLIO
-     ========================================================= -->
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:172554,100:164E63&height=180&section=header&text=SRITHARANYA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=65&descColor=67E8F9](https://capsule-render.vercel.app/api?type=rect\&color=0:0B1120,50:172554,100:164E63\&height=180\&section=header\&text=SRITHARANYA\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=40\&desc=FULL%20STACK%20DEVELOPER\&descSize=17\&descAlignY=65\&descColor=67E8F9)" width="100%"/>
 
-<!-- ==================== HERO SECTION ==================== -->
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Frontend+%7C+Backend+%7C+Database;Engineering+Scalable+Digital+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1200\&color=67E8F9\&center=true\&vCenter=true\&width=650\&lines=Building+Modern+Web+Applications;Frontend+%7C+Backend+%7C+Database;Engineering+Scalable+Digital+Solutions)" />
 
-<div align="center">
-
-<img src="./Sritharanya_ Full Stack Developer Banner.png"
-     width="100%"
-     alt="Sritharanya Full Stack Developer Banner"/>
-
-<br/>
-
-# SRITHARANYA
-
-### FULL STACK DEVELOPER
-
-Building thoughtful digital experiences through technology,
-creative problem-solving, and continuous learning.
-
-<br/>
-
-<a href="https://github.com/sritharanya">
-  <img src="https://img.shields.io/badge/GITHUB-EXPLORE%20PROFILE-9D7CD8?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/sritharanya?tab=repositories">
-  <img src="https://img.shields.io/badge/PROJECTS-VIEW%20WORK-28213A?style=for-the-badge&logo=github&logoColor=C4A7FF"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sritharanya&style=flat-square&color=9D7CD8&label=PROFILE+VISITS"/>
-<img src="https://img.shields.io/github/followers/sritharanya?style=flat-square&color=9D7CD8&label=FOLLOWERS"/>
-
-</div>
+\</div>
 
 ---
 
-<!-- ==================== ABOUT SECTION ==================== -->
+## PROFESSIONAL PROFILE
 
-## 01 / ABOUT ME
+Full Stack Developer with a strong interest in building modern web applications, developing efficient backend systems, and creating meaningful digital solutions.
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+Focused on clean code, responsive interfaces, application architecture, database management, and continuous technical growth.
 
-### A developer with a creative mindset and a practical approach to problem-solving.
+## TECHNICAL EXPERTISE
 
-I'm Sritharanya, a Full Stack Developer interested in building user-friendly applications and meaningful digital experiences.
+**Frontend Development**
 
-My interests span frontend development, backend programming, database management, and data analytics.
 
-I enjoy learning how different technologies work together to create reliable, responsive, and engaging applications.
 
-**Currently Exploring**
+\
 
-`React` `C#` `ASP.NET` `Oracle` `Power BI`
 
-</td>
-<td width="35%" align="center" valign="middle">
+**Backend Development**
 
-<img src="./Code, Curiosity, and Growth.png"
-     width="100%"
-     alt="Code, Curiosity, and Growth"/>
 
-</td>
-</tr>
-</table>
+\
 
-### PROFESSIONAL FOCUS
 
-| Area | Focus |
-|:---|:---|
-| Frontend | Responsive web interfaces and React |
-| Backend | C# and ASP.NET |
-| Database | Oracle and SQL |
-| Analytics | Power BI |
-| Integration | REST APIs |
+**Database & Analytics**
+
+\
+
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+## AREAS OF INTEREST
 
-## 02 / TECHNICAL EXPERTISE
+| Area                 | Focus                              |
+| -------------------- | ---------------------------------- |
+| Web Development      | Responsive and modern applications |
+| Frontend Engineering | React and JavaScript               |
+| Backend Engineering  | ASP.NET and C#                     |
+| API Development      | REST API integration               |
+| Database Systems     | Oracle SQL                         |
+| Data Analytics       | Power BI dashboards                |
 
-### FRONTEND DEVELOPMENT
+## GITHUB ANALYTICS
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML CSS JavaScript React"/>
-</p>
+\<div align="center">
 
-### BACKEND DEVELOPMENT
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=sritharanya&show_icons=true&theme=transparent&hide_border=true&title_color=67E8F9&icon_color=67E8F9&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=sritharanya\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=67E8F9\&icon_color=67E8F9\&text_color=C9D1D9)"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" alt="C Sharp and Dotnet"/>
-</p>
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya&layout=compact&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya\&layout=compact\&theme=transparent\&hide_border=true\&title_color=67E8F9\&text_color=C9D1D9)"/>
 
-### DATABASE MANAGEMENT
-
-<p>
-<img src="https://skillicons.dev/icons?i=oracle&theme=dark" alt="Oracle"/>
-</p>
-
-### DATA & INTEGRATION
-
-<p>
-<img src="https://img.shields.io/badge/POWER_BI-28213A?style=flat-square&logo=powerbi&logoColor=F2C811"/>
-<img src="https://img.shields.io/badge/REST_API-28213A?style=flat-square&logo=fastapi&logoColor=C4A7FF"/>
-</p>
+\</div>
 
 ---
 
-<!-- ==================== SKILLS DASHBOARD ==================== -->
+## CONTRIBUTION ACTIVITY
 
-## 03 / SKILL DEVELOPMENT
+\<div align="center">
 
-A visual representation of my current technical learning focus.
+\<img src="[https://streak-stats.demolab.com?user=sritharanya&theme=transparent&hide_border=true&ring=67E8F9&fire=8B5CF6&currStreakLabel=67E8F9](https://streak-stats.demolab.com?user=sritharanya\&theme=transparent\&hide_border=true\&ring=67E8F9\&fire=8B5CF6\&currStreakLabel=67E8F9)"/>
 
-*Progress values are illustrative self-assessments. Update them to reflect your actual proficiency.*
+\</div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## CONNECT
 
-**HTML & CSS**
+\<div align="center">
 
-<img src="https://img.shields.io/badge/85%25-9D7CD8?style=flat-square&labelColor=28213A"/>
+\<a href="[https://github.com/sritharanya](https://github.com/sritharanya)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-**JavaScript**
+\</div>
 
-<img src="https://img.shields.io/badge/75%25-9D7CD8?style=flat-square&labelColor=28213A"/>
+\<div align="center">
 
-**React**
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:172554,100:0B1120&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:164E63,50:172554,100:0B1120\&height=65\&section=footer)"/>
 
-<img src="https://img.shields.io/badge/65%25-9D7CD8?style=flat-square&labelColor=28213A"/>
+**DESIGN · DEVELOP · DELIVER**
 
-</td>
-<td width="50%" valign="top">
-
-**C# / ASP.NET**
-
-<img src="https://img.shields.io/badge/70%25-9D7CD8?style=flat-square&labelColor=28213A"/>
-
-**Oracle**
-
-<img src="https://img.shields.io/badge/65%25-9D7CD8?style=flat-square&labelColor=28213A"/>
-
-**Power BI**
-
-<img src="https://img.shields.io/badge/55%25-9D7CD8?style=flat-square&labelColor=28213A"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ==================== PROJECT SHOWCASE ==================== -->
-
-## 04 / FEATURED PROJECTS
-
-A selection of projects demonstrating my development interests and technical capabilities.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### PROJECT / 01
-
-**Project Name**
-
-A responsive web application designed to deliver a simple and intuitive user experience.
-
-**TECHNOLOGIES**
-
-`HTML` `CSS` `JavaScript`
-
-[View Repository](https://github.com/sritharanya?tab=repositories)
-
-</td>
-<td width="50%" valign="top">
-
-### PROJECT / 02
-
-**Project Name**
-
-A full-stack application focused on backend functionality and structured application development.
-
-**TECHNOLOGIES**
-
-`C#` `ASP.NET` `Oracle`
-
-[View Repository](https://github.com/sritharanya?tab=repositories)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### PROJECT / 03
-
-**Project Name**
-
-An interactive application focused on frontend functionality and responsive design.
-
-**TECHNOLOGIES**
-
-`React` `JavaScript` `CSS`
-
-[View Repository](https://github.com/sritharanya?tab=repositories)
-
-</td>
-<td width="50%" valign="top">
-
-### PROJECT / 04
-
-**Project Name**
-
-A data-oriented project focused on organizing information and presenting meaningful insights.
-
-**TECHNOLOGIES**
-
-`Oracle` `SQL` `Power BI`
-
-[View Repository](https://github.com/sritharanya?tab=repositories)
-
-</td>
-</tr>
-</table>
-
-[Explore all my repositories](https://github.com/sritharanya?tab=repositories)
-
----
-
-<!-- ==================== GITHUB ANALYTICS ==================== -->
-
-## 05 / GITHUB ANALYTICS
-
-A snapshot of my coding activity, language preferences, and development journey.
-
-<div align="center">
-
-### CONTRIBUTION OVERVIEW
-
-<img src="https://github-readme-stats.vercel.app/api?username=sritharanya&show_icons=true&hide_border=true&bg_color=171525&title_color=C4A7FF&text_color=DDD5E9&icon_color=B69AFF"
-     width="100%"
-     alt="GitHub Statistics"/>
-
-<br/>
-
-### LANGUAGE DISTRIBUTION
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya&layout=compact&hide_border=true&bg_color=171525&title_color=C4A7FF&text_color=DDD5E9"
-     width="100%"
-     alt="Most Used Languages"/>
-
-<br/>
-
-### CONTRIBUTION STREAK
-
-<img src="https://streak-stats.demolab.com?user=sritharanya&hide_border=true&background=171525&ring=B69AFF&fire=E5A3D1&currStreakLabel=C4A7FF&sideLabels=C4A7FF&currStreakNum=FFFFFF&sideNums=DDD5E9&dates=99909F"
-     width="100%"
-     alt="GitHub Contribution Streak"/>
-
-<br/>
-
-### ACTIVITY TIMELINE
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sritharanya&bg_color=171525&color=C4A7FF&line=9D7CD8&point=E5A3D1&area=true&hide_border=true"
-     width="100%"
-     alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
-<!-- ==================== DEVELOPMENT APPROACH ==================== -->
-
-## 06 / DEVELOPMENT APPROACH
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 01 / LEARN
-
-Exploring new technologies, frameworks, and development practices.
-
-</td>
-<td width="33%" valign="top">
-
-### 02 / BUILD
-
-Turning ideas and concepts into practical applications.
-
-</td>
-<td width="33%" valign="top">
-
-### 03 / IMPROVE
-
-Refining technical skills through experimentation and projects.
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ==================== CONTACT SECTION ==================== -->
-
-## 07 / LET'S CONNECT
-
-<table>
-<tr>
-<td width="65%" valign="middle">
-
-### SRITHARANYA
-
-**Full Stack Developer**
-
-I'm always interested in connecting with developers, sharing ideas, and learning from new experiences.
-
-Building with curiosity. Growing with every project.
-
-<br/>
-
-<a href="https://github.com/sritharanya">
-<img src="https://img.shields.io/badge/CONNECT%20ON%20GITHUB-9D7CD8?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="35%" valign="middle" align="center">
-
-<img src="./banner.png"
-     width="100%"
-     alt="Sritharanya Portfolio Banner"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-*Thank you for taking a moment to explore my work.*
-
-**CODE WITH PURPOSE · CREATE WITH CURIOSITY · GROW WITH PASSION**
-
-</div>
-
-<!-- ==================== FOOTER ==================== -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171525,50:514078,100:9D7CD8&height=100&section=footer"
-     width="100%"
-     alt="Midnight Lavender Footer"/>
-
-</div>
-
-<!-- =========================================================
-     END OF README
-     ========================================================= -->
+\</div>
