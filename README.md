@@ -1,84 +1,130 @@
-\<div align="center">
+ 
+<!-- ═══════════════════════════════════════════════ -->
+<!--                  HEADER                         -->
+<!-- ═══════════════════════════════════════════════ -->
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:172554,100:164E63&height=180&section=header&text=SRITHARANYA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=65&descColor=67E8F9](https://capsule-render.vercel.app/api?type=rect\&color=0:0B1120,50:172554,100:164E63\&height=180\&section=header\&text=SRITHARANYA\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=40\&desc=FULL%20STACK%20DEVELOPER\&descSize=17\&descAlignY=65\&descColor=67E8F9)" width="100%"/>
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Frontend+%7C+Backend+%7C+Database;Engineering+Scalable+Digital+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1200\&color=67E8F9\&center=true\&vCenter=true\&width=650\&lines=Building+Modern+Web+Applications;Frontend+%7C+Backend+%7C+Database;Engineering+Scalable+Digital+Solutions)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDE9F7,50:DCD2F0,100:C4B5DF&height=210&section=header&text=Sritharanya&fontSize=58&fontColor=514467&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer&descSize=18&descColor=74658B&descAlignY=60" width="100%" />
 
-\</div>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=400&size=19&pause=1800&color=8875A6&center=true&vCenter=true&width=550&lines=Building+thoughtful+digital+experiences;Creating+with+code+and+curiosity;Learning%2C+building%2C+and+growing" />
+
+<br/><br/>
+
+*Thoughtful code. Meaningful experiences. Continuous growth.*
+
+</div>
 
 ---
 
-## PROFESSIONAL PROFILE
+## About Me
 
-Full Stack Developer with a strong interest in building modern web applications, developing efficient backend systems, and creating meaningful digital solutions.
+Hello! I'm **Sritharanya**, a Full Stack Developer who enjoys transforming ideas into functional, intuitive, and user-friendly digital experiences.
 
-Focused on clean code, responsive interfaces, application architecture, database management, and continuous technical growth.
+I love exploring both frontend and backend development, understanding how systems work together, and continuously expanding my technical knowledge.
 
-## TECHNICAL EXPERTISE
+- Developing responsive and user-friendly web applications.
+- Building interactive interfaces with modern frontend technologies.
+- Exploring backend development and REST API integrations.
+- Working with databases and data visualization tools.
+- Always curious to learn, experiment, and improve.
+
+---
+
+## Technologies & Tools
+
+*A collection of technologies I work with and enjoy exploring.*
+
+<div align="center">
 
 **Frontend Development**
 
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=light" />
 
-
-\
-
+<br/><br/>
 
 **Backend Development**
 
+<img src="https://skillicons.dev/icons?i=dotnet,cs&theme=light" />
 
-\
+<br/><br/>
 
+**Database & Data Analytics**
 
-**Database & Analytics**
+<img src="https://skillicons.dev/icons?i=oracle&theme=light" />
 
-\
+<br/><br/>
 
+<img src="https://img.shields.io/badge/Power%20BI-E9DFAE?style=flat-square&logo=powerbi&logoColor=695C37" />
+&nbsp;
+<img src="https://img.shields.io/badge/REST%20API-D8E9E5?style=flat-square&logo=fastapi&logoColor=477D70" />
 
----
-
-## AREAS OF INTEREST
-
-| Area                 | Focus                              |
-| -------------------- | ---------------------------------- |
-| Web Development      | Responsive and modern applications |
-| Frontend Engineering | React and JavaScript               |
-| Backend Engineering  | ASP.NET and C#                     |
-| API Development      | REST API integration               |
-| Database Systems     | Oracle SQL                         |
-| Data Analytics       | Power BI dashboards                |
-
-## GITHUB ANALYTICS
-
-\<div align="center">
-
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=sritharanya&show_icons=true&theme=transparent&hide_border=true&title_color=67E8F9&icon_color=67E8F9&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=sritharanya\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=67E8F9\&icon_color=67E8F9\&text_color=C9D1D9)"/>
-
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya&layout=compact&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya\&layout=compact\&theme=transparent\&hide_border=true\&title_color=67E8F9\&text_color=C9D1D9)"/>
-
-\</div>
+</div>
 
 ---
 
-## CONTRIBUTION ACTIVITY
+## GitHub Overview
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://streak-stats.demolab.com?user=sritharanya&theme=transparent&hide_border=true&ring=67E8F9&fire=8B5CF6&currStreakLabel=67E8F9](https://streak-stats.demolab.com?user=sritharanya\&theme=transparent\&hide_border=true\&ring=67E8F9\&fire=8B5CF6\&currStreakLabel=67E8F9)"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sritharanya&show_icons=true&hide_border=true&bg_color=F9F7FC&title_color=76638F&text_color=706A7B&icon_color=A28BC5" />
 
-\</div>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sritharanya&layout=compact&hide_border=true&bg_color=F9F7FC&title_color=76638F&text_color=706A7B" />
 
-## CONNECT
+<br/><br/>
 
-\<div align="center">
+<img width="65%" src="https://streak-stats.demolab.com?user=sritharanya&hide_border=true&background=F9F7FC&ring=A28BC5&fire=C49DB7&currStreakLabel=76638F&sideLabels=76638F&currStreakNum=706A7B&sideNums=706A7B&dates=99909F" />
 
-\<a href="[https://github.com/sritharanya](https://github.com/sritharanya)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+</div>
 
-\</div>
+---
 
-\<div align="center">
+## What I Love Building
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:172554,100:0B1120&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:164E63,50:172554,100:0B1120\&height=65\&section=footer)"/>
+<div align="center">
 
-**DESIGN · DEVELOP · DELIVER**
+| Area | What interests me |
+|:---|:---|
+| Web Development | Modern and responsive applications |
+| Frontend | Interactive React experiences |
+| Backend | ASP.NET and C# applications |
+| API Development | REST API design and integration |
+| Data Analytics | Power BI dashboards and insights |
 
-\</div>
+</div>
+
+---
+
+## A Little More About My Journey
+
+I'm a firm believer that becoming a better developer is a continuous process.
+
+Every project, challenge, and new technology is an opportunity to learn something meaningful. I'm always looking forward to exploring new ideas, strengthening my skills, and building things that make a difference.
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/sritharanya">
+<img src="https://img.shields.io/badge/GitHub-77658F?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+*Always happy to connect, collaborate, and learn from fellow developers.*
+
+</div>
+
+---
+
+<div align="center">
+
+### Code with purpose. Create with passion. Grow with curiosity.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5DF,50:DCD2F0,100:EDE9F7&height=115&section=footer" width="100%" />
+
+</div>
