@@ -5,7 +5,7 @@
 <tr>
 <td width="65%" valign="middle">
 
-<img src="https://img.shields.io/badge/PORTFOLIO-FULL_STACK_DEVELOPER-B69AD8?style=flat-square" />
+<!-- <img src="https://img.shields.io/badge/PORTFOLIO-FULL_STACK_DEVELOPER-B69AD8?style=flat-square" /> -->
 
 # Hello, I'm Sritharanya. 🌷
 
@@ -186,7 +186,7 @@ Refining skills through experimentation and projects.
 
 **MY CONTRIBUTION GARDEN**
 
-<img src="https://raw.githubusercontent.com/sritharanya/sritharanya/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation"/>
+<!-- <img src="https://raw.githubusercontent.com/sritharanya/sritharanya/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation"/> -->
 
 ---
 
