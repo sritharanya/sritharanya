@@ -1,7 +1,3 @@
-
-![Uploading Sritharanya_ Full Stack Developer Banner.png…]()
-
-
 <!-- Animated Header -->
 <div align="center">
 
