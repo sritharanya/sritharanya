@@ -5,6 +5,7 @@
 ====================================================== -->
 
 <div align="center">
+<img width="1672" height="941" alt="Sritharanya_ Full Stack Developer Banner" src="https://github.com/user-attachments/assets/b7a8d756-4687-4344-852e-ff489df5ed87" />
 
 <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0\:F6E7D8,18\:DCCEF0,36\:C8DCCB,54\:F2C6C2,72\:F5DFA5,88\:C5DDEB,100\:E7C9A9&text=SRITHARANYA&fontSize=55&fontColor=66566A&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CREATIVE%20THINKER&descSize=16&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0\:F6E7D8,18\:DCCEF0,36\:C8DCCB,54\:F2C6C2,72\:F5DFA5,88\:C5DDEB,100\:E7C9A9\&text=SRITHARANYA\&fontSize=55\&fontColor=66566A\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20CREATIVE%20THINKER\&descSize=16\&descAlignY=60\&animation=fadeIn)"/>
 
@@ -272,7 +273,7 @@ Improving with every project.
 
 ---
 
-<a id="contact">\</a>
+<a id="contact"></a>
 
 # 08. Let's Connect 💌
 
