@@ -14,11 +14,11 @@
 
 <br/><br/>
 
-<a href="#about">\<img src="[https://img.shields.io/badge/ABOUT%20ME-F6E7D8?style=for-the-badge&labelColor=F6E7D8&color=F6E7D8](https://img.shields.io/badge/ABOUT%20ME-F6E7D8?style=for-the-badge\&labelColor=F6E7D8\&color=F6E7D8)" />\</a>
-<a href="#skills">\<img src="[https://img.shields.io/badge/SKILLS-DCCEF0?style=for-the-badge&labelColor=DCCEF0&color=DCCEF0](https://img.shields.io/badge/SKILLS-DCCEF0?style=for-the-badge\&labelColor=DCCEF0\&color=DCCEF0)" />\</a>
-<a href="#projects">\<img src="[https://img.shields.io/badge/PROJECTS-C8DCCB?style=for-the-badge&labelColor=C8DCCB&color=C8DCCB](https://img.shields.io/badge/PROJECTS-C8DCCB?style=for-the-badge\&labelColor=C8DCCB\&color=C8DCCB)" />\</a>
-<a href="#github">\<img src="[https://img.shields.io/badge/GITHUB-F2C6C2?style=for-the-badge&labelColor=F2C6C2&color=F2C6C2](https://img.shields.io/badge/GITHUB-F2C6C2?style=for-the-badge\&labelColor=F2C6C2\&color=F2C6C2)" />\</a>
-<a href="#contact">\<img src="[https://img.shields.io/badge/CONTACT-F5DFA5?style=for-the-badge&labelColor=F5DFA5&color=F5DFA5](https://img.shields.io/badge/CONTACT-F5DFA5?style=for-the-badge\&labelColor=F5DFA5\&color=F5DFA5)" />\</a>
+<a href="#about"><img src="[https://img.shields.io/badge/ABOUT%20ME-F6E7D8?style=for-the-badge&labelColor=F6E7D8&color=F6E7D8](https://img.shields.io/badge/ABOUT%20ME-F6E7D8?style=for-the-badge\&labelColor=F6E7D8\&color=F6E7D8)" />\</a>
+<a href="#skills"><img src="[https://img.shields.io/badge/SKILLS-DCCEF0?style=for-the-badge&labelColor=DCCEF0&color=DCCEF0](https://img.shields.io/badge/SKILLS-DCCEF0?style=for-the-badge\&labelColor=DCCEF0\&color=DCCEF0)" />\</a>
+<a href="#projects"><img src="[https://img.shields.io/badge/PROJECTS-C8DCCB?style=for-the-badge&labelColor=C8DCCB&color=C8DCCB](https://img.shields.io/badge/PROJECTS-C8DCCB?style=for-the-badge\&labelColor=C8DCCB\&color=C8DCCB)" />\</a>
+<a href="#github"><img src="[https://img.shields.io/badge/GITHUB-F2C6C2?style=for-the-badge&labelColor=F2C6C2&color=F2C6C2](https://img.shields.io/badge/GITHUB-F2C6C2?style=for-the-badge\&labelColor=F2C6C2\&color=F2C6C2)" />\</a>
+<a href="#contact"><img src="[https://img.shields.io/badge/CONTACT-F5DFA5?style=for-the-badge&labelColor=F5DFA5&color=F5DFA5](https://img.shields.io/badge/CONTACT-F5DFA5?style=for-the-badge\&labelColor=F5DFA5\&color=F5DFA5)" />\</a>
 
 <br/><br/>
 
@@ -284,11 +284,11 @@ I'm always happy to connect, collaborate, exchange ideas and learn from fellow d
 
 <br/>
 
-<a href="[https://github.com/sritharanya](https://github.com/sritharanya)"> \<img src="[https://img.shields.io/badge/GitHub-77658F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-77658F?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="[https://github.com/sritharanya](https://github.com/sritharanya)"> <img src="[https://img.shields.io/badge/GitHub-77658F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-77658F?style=for-the-badge\&logo=github\&logoColor=white)"/> </a>
 
 <!-- Add your LinkedIn URL and professional email below -->
 
-<br/>\<br/>
+<br/><br/>
 
 *Let's connect, collaborate and create something wonderful.*
 
