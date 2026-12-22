@@ -7,19 +7,22 @@
 <div align="center">
 <img width="1672" height="941" alt="Sritharanya_ Full Stack Developer Banner" src="https://github.com/user-attachments/assets/b7a8d756-4687-4344-852e-ff489df5ed87" />
 
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0\:F6E7D8,18\:DCCEF0,36\:C8DCCB,54\:F2C6C2,72\:F5DFA5,88\:C5DDEB,100\:E7C9A9&text=SRITHARANYA&fontSize=55&fontColor=66566A&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CREATIVE%20THINKER&descSize=16&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0\:F6E7D8,18\:DCCEF0,36\:C8DCCB,54\:F2C6C2,72\:F5DFA5,88\:C5DDEB,100\:E7C9A9\&text=SRITHARANYA\&fontSize=55\&fontColor=66566A\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20CREATIVE%20THINKER\&descSize=16\&descAlignY=60\&animation=fadeIn)"/>
 
-<br/>
-
-<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=967EA8&center=true&vCenter=true&width=700&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Georgia\&size=22\&duration=3000\&pause=1000\&color=967EA8\&center=true\&vCenter=true\&width=700\&lines=Hello%2C+I)'m+Sritharanya+%F0%9F%8C%B7;I+build+meaningful+digital+experiences;Frontend+%7C+Backend+%7C+Creative+Development;Thoughtful+code.+Meaningful+experiences." />
-
-<br/><br/>
-
-<a href="#about"><img src="[https://img.shields.io/badge/ABOUT%20ME-F6E7D8?style=for-the-badge&labelColor=F6E7D8&color=F6E7D8](https://img.shields.io/badge/ABOUT%20ME-F6E7D8?style=for-the-badge\&labelColor=F6E7D8\&color=F6E7D8)" /></a>
-<a href="#skills"><img src="[https://img.shields.io/badge/SKILLS-DCCEF0?style=for-the-badge&labelColor=DCCEF0&color=DCCEF0](https://img.shields.io/badge/SKILLS-DCCEF0?style=for-the-badge\&labelColor=DCCEF0\&color=DCCEF0)" /></a>
-<a href="#projects"><img src="[https://img.shields.io/badge/PROJECTS-C8DCCB?style=for-the-badge&labelColor=C8DCCB&color=C8DCCB](https://img.shields.io/badge/PROJECTS-C8DCCB?style=for-the-badge\&labelColor=C8DCCB\&color=C8DCCB)" /></a>
-<a href="#github"><img src="[https://img.shields.io/badge/GITHUB-F2C6C2?style=for-the-badge&labelColor=F2C6C2&color=F2C6C2](https://img.shields.io/badge/GITHUB-F2C6C2?style=for-the-badge\&labelColor=F2C6C2\&color=F2C6C2)" /></a>
-<a href="#contact"><img src="[https://img.shields.io/badge/CONTACT-F5DFA5?style=for-the-badge&labelColor=F5DFA5&color=F5DFA5](https://img.shields.io/badge/CONTACT-F5DFA5?style=for-the-badge\&labelColor=F5DFA5\&color=F5DFA5)" /></a>
+<a href="#about">
+<img src="https://img.shields.io/badge/ABOUT%20ME-F6E7D8?style=for-the-badge&labelColor=F6E7D8&color=F6E7D8" />
+</a>
+<a href="#skills">
+<img src="https://img.shields.io/badge/SKILLS-DCCEF0?style=for-the-badge&labelColor=DCCEF0&color=DCCEF0" />
+</a>
+<a href="#projects">
+<img src="https://img.shields.io/badge/PROJECTS-C8DCCB?style=for-the-badge&labelColor=C8DCCB&color=C8DCCB" />
+</a>
+<a href="#github">
+<img src="https://img.shields.io/badge/GITHUB-F2C6C2?style=for-the-badge&labelColor=F2C6C2&color=F2C6C2" />
+</a>
+<a href="#contact">
+<img src="https://img.shields.io/badge/CONTACT-F5DFA5?style=for-the-badge&labelColor=F5DFA5&color=F5DFA5" />
+</a>
 
 <br/><br/>
 
@@ -31,7 +34,7 @@
 
 <a id="about"></a>
 
-# 01. About Me ✿
+# 01. About Me 
 
 <div align="center">
 
