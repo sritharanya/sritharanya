@@ -282,26 +282,39 @@ Improving with every project.
 
 <div align="center">
 
-### Have an idea? Let's build something meaningful.
+### Have an idea? Let's make it happen!
 
-I'm always happy to connect, collaborate, exchange ideas and learn from fellow developers.
+I'm always open to connecting with developers, discussing ideas,
+exploring opportunities and collaborating on meaningful projects.
 
 <br/>
 
-<a href="[https://github.com/sritharanya](https://github.com/sritharanya)"> <img src="[https://img.shields.io/badge/GitHub-77658F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-77658F?style=for-the-badge\&logo=github\&logoColor=white)"/> </a>
-
-<!-- Add your LinkedIn URL and professional email below -->
+<img src="https://img.shields.io/badge/LET'S%20TALK-F2C6C2?style=for-the-badge&labelColor=F2C6C2&color=F2C6C2" />
 
 <br/><br/>
 
-*Let's connect, collaborate and create something wonderful.*
+### 💌 Have a project or opportunity in mind?
 
-<br/>
+<a href="mailto:YOUR_EMAIL@example.com?subject=Hello%20Sritharanya!&body=Hi%20Sritharanya%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20love%20to%20connect.%0A%0AMessage%3A%0A%0A">
+  <img src="https://img.shields.io/badge/SEND%20ME%20AN%20EMAIL-967EA8?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-### Thoughtful code. Meaningful experiences. Continuous growth.
+<br/><br/>
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0\:F6E7D8,18\:DCCEF0,36\:C8DCCB,54\:F2C6C2,72\:F5DFA5,88\:C5DDEB,100\:E7C9A9](https://capsule-render.vercel.app/api?type=waving\&height=150\&section=footer\&color=0\:F6E7D8,18\:DCCEF0,36\:C8DCCB,54\:F2C6C2,72\:F5DFA5,88\:C5DDEB,100\:E7C9A9)" width="100%"/>
+### 🌷 Find me around the web
 
-**Made with ♡ by Sritharanya**
+<a href="https://github.com/sritharanya">
+  <img src="https://img.shields.io/badge/GITHUB-C8DCCB?style=for-the-badge&logo=github&logoColor=66566A" />
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LINKEDIN-C5DDEB?style=for-the-badge&logo=linkedin&logoColor=496B83" />
+</a>
+
+<br/><br/>
+
+*Whether it's a collaboration, a project idea or just a friendly hello — my inbox is open!*
+
+### Let's create something meaningful together. ✨
 
 </div>
